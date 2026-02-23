@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Malick Sow -- Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Malick SOW</h1>
+        <p class="subtitle">Master Informatique — Systèmes, Réseaux & Sécurité • Orientation Cloud</p>
+        <p class="tagline">Recherche alternance 2026/2027 (Bac+5) — Cloud / Sysadmin / Réseaux / Cybersécurité</p>
+
+        <div class="links">
+          <a href="mailto:sowmalick17@yahoo.com">sowmalick17@yahoo.com</a>
+          <span class="dot">•</span>
+          <a href="https://github.com/MSow17" target="_blank" rel="noreferrer">GitHub</a>
+          <span class="dot">•</span>
+          <a href="https://linkedin.com/in/Malicksow" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img src="assets/me.jpg" alt="Photo de Malick Sow" />
+      </div>
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Malick</a>
+
+      <div class="nav-links">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#experience">Expériences</a>
+        <a href="#education">Formation</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="all-toggle" type="button" aria-pressed="false">
+        Tout réduire
+      </button>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- A PROPOS -->
+    <!-- A PROPOS -->
+<section id="about" class="collapsible">
+  <div class="section-head">
+    <h2>À propos de moi</h2>
+    <button class="collapse-btn" type="button" aria-expanded="true">Réduire</button>
+  </div>
+
+  <div class="section-body">
+    <p>
+      Mon parcours est d’abord scientifique. J’ai obtenu un baccalauréat S1 au Sénégal,
+      spécialisé en mathématiques, physique et chimie. Depuis le collège, les mathématiques
+      occupaient une place centrale dans mon projet académique, avec l’objectif initial
+      de poursuivre vers la recherche en algèbre.
+    </p>
+
+    <p>
+      J’ai intégré l’Université Gaston Berger de Saint-Louis en MPI (Mathématiques, Physique,
+      Informatique). C’est au cours de cette formation que j’ai découvert l’informatique
+      de manière approfondie. Cette découverte a progressivement déplacé mon centre
+      d’intérêt vers les systèmes informatiques, les réseaux et la sécurité, domaines où
+      le raisonnement mathématique et la rigueur logique restent essentiels.
+    </p>
+
+    <p>
+      La pandémie de COVID-19 a entraîné l’interruption des enseignements avant la fin du
+      premier semestre. En parallèle, j’avais engagé des démarches pour poursuivre mes
+      études en France. J’ai alors intégré un DUT GEII, formation qui m’a permis de consolider
+      des compétences fondamentales en systèmes, réseaux, électronique et automatisme.
+    </p>
+
+    <p>
+      À l’issue du DUT, j’ai souhaité me spécialiser davantage en informatique, notamment
+      en systèmes, réseaux, sécurité et cloud computing. Après une admission en école
+      d’ingénierie orientée réseaux et cloud (sans poursuite faute de contrat), j’ai intégré
+      une Licence puis un Master en informatique à l’Université Claude Bernard Lyon 1.
+    </p>
+
+    <p>
+      Aujourd’hui, je recherche une <strong>alternance</strong> pour ma dernière année de master
+      dans les domaines <strong>cloud / systèmes / réseaux / cybersécurité</strong>, avec un rythme
+      de <strong>2 semaines en entreprise / 2 semaines en formation</strong>.
+      Je suis également <strong>ouvert à un stage de 2 mois (juillet–août)</strong> si cela permet de
+      démarrer une collaboration et d’évoluer ensuite vers une alternance.
+    </p>
+  </div>
+</section>
+
+
+    <!-- COMPETENCES -->
+    <section id="skills" class="collapsible">
+      <div class="section-head">
+        <h2>Compétences</h2>
+        <button class="collapse-btn" type="button" aria-expanded="true">Réduire</button>
+      </div>
+
+      <div class="section-body">
+        <div class="grid">
+          <div class="card">
+            <h3>Cloud & Virtualisation</h3>
+            <ul>
+              <li>AWS (EC2)</li>
+              <li>OpenStack (VMs, réseaux)</li>
+              <li>Docker</li>
+              <li>Virtualisation (VMware, Hyper-V)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Réseaux</h3>
+            <ul>
+              <li>TCP/IP, routage, NAT</li>
+              <li>DHCP / DNS (bases)</li>
+              <li>VLAN</li>
+              <li>NETCONF / YANG (automatisation réseau)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Sécurité</h3>
+            <ul>
+              <li>Analyse de trafic : tcpdump, Wireshark</li>
+              <li>Recon : Nmap</li>
+              <li>Audit : Burp Suite</li>
+              <li>VPN IPSec (strongSwan)</li>
+              <li>iptables (filtrage/NAT)</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Automatisation & Dev</h3>
+            <ul>
+              <li>Python, Bash, AWK</li>
+              <li>Git / GitHub</li>
+              <li>API : FastAPI (bases)</li>
+              <li>C/C++, Java, Python, PHP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projects" class="collapsible">
+      <div class="section-head">
+        <h2>Projets académiques</h2>
+        <button class="collapse-btn" type="button" aria-expanded="true">Réduire</button>
+      </div>
+
+      <div class="section-body">
+
+        <!-- PROJET 2 -->
+        <article class="project">
+          <h3>Automatisation de la configuration réseau — NETCONF / YANG</h3>
+          <p class="meta">
+            Projet académique en cours • Automatisation réseau • Python
+          </p>
+
+          <p>
+            Ce projet vise à automatiser la configuration d’équipements réseau à l’aide
+            du protocole <strong>NETCONF</strong> et des modèles de données
+            <strong>YANG</strong>, via des scripts Python utilisant la bibliothèque
+            <strong>ncclient</strong>.
+          </p>
+
+          <p>
+            L’objectif est d’explorer une approche proche de l’<em>Infrastructure as Code</em>
+            appliquée aux réseaux, afin d’améliorer la cohérence des configurations,
+            réduire les erreurs humaines et faciliter les mises à jour à grande échelle.
+          </p>
+
+          <h4>Travaux réalisés</h4>
+          <ul>
+            <li>Connexion aux équipements réseau via NETCONF</li>
+            <li>Récupération et analyse des configurations (running-config)</li>
+            <li>Manipulation de modèles YANG</li>
+            <li>Scripts Python pour lecture et modification ciblée de paramètres</li>
+          </ul>
+
+          <h4>Axes en cours de développement</h4>
+          <ul>
+            <li>Mécanisme de validation automatique avant déploiement</li>
+            <li>Gestion des erreurs et rollback</li>
+            <li>Structuration modulaire du code</li>
+          </ul>
+
+          <p>
+            Ce projet me permet de relier mes compétences en réseaux et en programmation
+            Python, tout en développant une vision orientée NetOps / DevNet.
+          </p>
+
+          <p>
+            <a href="rapport_netconf.pdf" target="_blank" class="btn">
+              Consulter le rapport complet du projet
+            </a>
+          </p>
+        </article>
+
+        <!-- PROJET 3 -->
+        <article class="project">
+          <h3>Automatisation en administration systèmes — Bash & AWK</h3>
+          <p class="meta">Projet académique • Systèmes Linux</p>
+
+          <p>
+            Automatisation de la génération de pages HTML individuelles à partir d’une base de données (type tableur).
+          </p>
+
+          <ul>
+            <li>Scripts Bash (orchestration)</li>
+            <li>AWK (parsing + transformation)</li>
+            <li>Génération HTML + organisation arborescence</li>
+          </ul>
+
+           <div class="proof">
+             <span class="badge">Code source</span>
+
+              <p class="hint">
+                <a class="git-link"
+                  href="code.awk"
+                  target="_blank"
+                  rel="noreferrer">
+               script.awk
+                </a>
+              </p>
+          </div>
+
+        </article>
+
+        <!-- PROJET 4 -->
+        <article class="project">
+          <h3>Pipeline Docker de fouille de données OAI-PMH — Python & FastAPI</h3>
+          <p class="meta">Projet académique • Déploiement Docker</p>
+
+          <p>
+            Pipeline de récupération et traitement de données via OAI-PMH, exposition via API (FastAPI),
+            conteneurisation avec Docker.
+          </p>
+
+          <ul>
+            <li>Python (Sickle) pour OAI-PMH</li>
+            <li>API FastAPI</li>
+            <li>Analyse automatique de textes (détection de controverses)</li>
+            <li>Docker / exécution conteneurisée</li>
+          </ul>
+
+          <div class="proof">
+             <span class="badge">Code source</span>
+
+              <p class="hint">
+                Dépôt GitHub :
+                <a class="git-link"
+                  href="https://github.com/MSow17/MB2"
+                  target="_blank"
+                  rel="noreferrer">
+                cliquez-ici
+                </a>
+              </p>
+              <p class="hint">Dockerfile / compose, Swagger FastAPI</p>
+          </div>
+
+          <div class="gallery">
+            <figure class="shot">
+              <img src="assets/docker.png"
+                  alt="docker-compose du pipeline OAI-PMH" loading="lazy">
+              <figcaption>docker-compose.yml et orchestration des services</figcaption>
+            </figure>
+
+            <figure class="shot">
+              <img src="assets/swagger.jpg"
+                  alt="Swagger FastAPI du projet OAI-PMH" loading="lazy">
+              <figcaption>Swagger UI – endpoints FastAPI</figcaption>
+            </figure>
+          </div>
+
+        </article>
+
+        <!-- PROJET 5 -->
+        <article class="project">
+          <h3>Narcotics Nights — Projet de programmation C++</h3>
+          <p class="meta">Projet académique • Programmation et algorithmique</p>
+
+          <p>
+            Jeu 2D en C++ (inspiré The Binding of Isaac) : génération procédurale, collisions, structuration POO.
+          </p>
+
+          <ul>
+            <li>Génération aléatoire de la carte</li>
+            <li>Gestion des collisions</li>
+            <li>Programmation orientée objet</li>
+          </ul>
+
+          <div class="proof">
+             <span class="badge">Code source</span>
+
+              <p class="hint">
+                Dépôt GitHub :
+                <a class="git-link"
+                  href="https://github.com/yasm3/narcotic-nights"
+                  target="_blank"
+                  rel="noreferrer">
+                cliquez-ici
+                </a>
+              </p>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Projet — Concours Technobot (robotique)</h3>
+            <p>Robot autonome — Concours inter-IUT</p>
+
+            <p>
+              Participation au concours <strong>Technobot</strong>, réunissant plusieurs IUT et
+              universités. L’objectif était de concevoir un robot autonome capable de suivre
+              un parcours imposé, récupérer une canette et la déposer dans une zone définie,
+              en un temps minimal.
+            </p>
+
+            <h4>Contraintes du concours</h4>
+            <ul>
+              <li>Autonomie complète du robot</li>
+              <li>Respect strict du parcours imposé par le jury</li>
+              <li>Optimisation du temps d’exécution</li>
+            </ul>
+
+            <h4>Travail réalisé</h4>
+            <ul>
+              <li>Conception et assemblage du robot</li>
+              <li>Intégration de capteurs</li>
+              <li>Développement de la logique de contrôle</li>
+              <li>Tests, ajustements et optimisation</li>
+            </ul>
+
+            <h4>Compétences développées</h4>
+            <ul>
+              <li>Travail en équipe sur un projet technique complexe</li>
+              <li>Approche système (matériel + logiciel)</li>
+              <li>Gestion de contraintes temps réel</li>
+            </ul>
+
+          <div class="proof">
+            <div class="video-wrapper">
+              <video controls preload="metadata">
+                <source src="assets/robot.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+              </video>
+            </div>
+
+            <p class="video-caption">
+              Démonstration du robot autonome — Concours Technobot
+            </p>
+          </div>
+
+            
+          </article>
+
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section id="experience" class="collapsible">
+      <div class="section-head">
+        <h2>Expériences (entreprise)</h2>
+        <button class="collapse-btn" type="button" aria-expanded="true">Réduire</button>
+      </div>
+
+      <div class="section-body">
+        <div class="timeline">
+
+          <div class="item">
+            <h3>Développeur Web & Sécurité — Stage</h3>
+            <p class="meta">SIRA Senegal • mai 2025 → juillet 2025</p>
+            <ul>
+              <li>Site web : PHP, MySQL, JavaScript, HTML/CSS</li>
+              <li>Audit sécurité : Burp Suite (vulnérabilités + corrections)</li>
+              <li>Déploiement temporaire sur AWS EC2</li>
+              <li>Git / GitHub</li>
+            </ul>
+            <span class="badge">Code source</span>
+
+              <p class="hint">
+                Dépôt GitHub :
+                <a class="git-link"
+                  href="https://github.com/MSow17/sira-public"
+                  target="_blank"
+                  rel="noreferrer">
+                cliquez-ici
+                </a>
+                <br>rapport de stage :
+                <a class="git-link"
+                  href="rapport.pdf"
+                  target="_blank"
+                  rel="noreferrer">
+                cliquez-ici
+                </a>
+              </p>
+          </div>
+
+          <div class="item">
+            <h3>Technicien Helpdesk / Maintenance — Stage</h3>
+            <p class="meta">Recyclage numérique (Longwy) • mai 2022 → juillet 2022</p>
+            <ul>
+              <li>Mise à jour d’équipements (PC, imprimantes, etc.)</li>
+              <li>Réparations logiciel + matériel</li>
+              <li>Configurations selon besoins (postes)</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMATION -->
+    <section id="education" class="collapsible">
+      <div class="section-head">
+        <h2>Parcours académique</h2>
+        <button class="collapse-btn" type="button" aria-expanded="true">Réduire</button>
+      </div>
+
+      <div class="section-body">
+        <div class="timeline">
+          <div class="item">
+            <h3>Master Informatique – Systèmes, Réseaux & Sécurité</h3>
+            <p class="meta">Université Claude Bernard Lyon 1 — 2025 à 2027</p>
+            <ul>
+              <li>Réseaux avancés, sécurité des systèmes et des réseaux</li>
+              <li>Cloud computing et virtualisation</li>
+              <li>Administration systèmes Linux</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>Licence Informatique générale</h3>
+            <p class="meta">Université Claude Bernard Lyon 1 — 2023 à 2025</p>
+            <ul>
+              <li>Programmation (C/C++, Java, Python)</li>
+              <li>Systèmes d’exploitation</li>
+              <li>Algorithmique et structures de données</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>DUT GEII</h3>
+            <p class="meta">Université de Lorraine — 2020 à 2022</p>
+            <ul>
+              <li>Systèmes embarqués et automatisme</li>
+              <li>Réseaux industriels et informatiques</li>
+              <li>Électronique et instrumentation</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <h3>MPI (Maths – Physique – Informatique)</h3>
+            <p class="meta">Université Gaston Berger (Sénégal) — 2019 à 2020 (interrompu – COVID)</p>
+            <ul>
+              <li>Mathématiques avancées (algèbre, analyse)</li>
+              <li>Physique fondamentale</li>
+              <li>Premiers concepts informatiques</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="collapsible">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <button class="collapse-btn" type="button" aria-expanded="true">Réduire</button>
+      </div>
+
+      <div class="section-body">
+        <div class="contact">
+          <p><strong>Email :</strong> <a href="mailto:sowmalick17@yahoo.com">sowmalick17@yahoo.com</a></p>
+          <p><strong>GitHub :</strong> <a href="https://github.com/MSow17" target="_blank" rel="noreferrer">github.com/MSow17</a></p>
+          <p><strong>LinkedIn :</strong> <a href="https://linkedin.com/in/Malicksow" target="_blank" rel="noreferrer">linkedin.com/in/Malicksow</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 — Malick Sow • Cloud / Systèmes / Réseaux / Sécurité</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
